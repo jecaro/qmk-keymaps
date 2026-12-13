@@ -2,7 +2,7 @@
 
 [![CI][status-png]][status]
 
-My [QMK](https://qmk.fm) keymaps:
+ My [QMK](https://qmk.fm) keymaps:
 
 - `sofle/rev1`: [Sofle](https://github.com/josefadamcik/SofleKeyboard)
 - `xiudi/xd68`: 
