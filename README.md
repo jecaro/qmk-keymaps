@@ -1,5 +1,7 @@
 # qmk-keymaps
 
+[![CI][status-png]][status]
+
 My [QMK](https://qmk.fm) keymaps:
 
 - `sofle/rev1`: [Sofle](https://github.com/josefadamcik/SofleKeyboard)
@@ -41,3 +43,6 @@ $ qmk flash -kb xiudi/xd68 -km jecaro_iso_azerty
 
 Put the keyboard in bootloader mode when asked using the reset button. The 
 Sofle halves are flashed one after the other, each plugged in alone.
+
+[status-png]: https://github.com/jecaro/qmk-keymaps/actions/workflows/nix-build.yml/badge.svg
+[status]: https://github.com/jecaro/qmk-keymaps/actions
