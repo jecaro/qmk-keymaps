@@ -1,0 +1,6 @@
+*.bin
+*.hex
+*.uf2
+.build/
+.qmk_firmware/
+result
