@@ -19,10 +19,10 @@
     "qmk_firmware": {
       "flake": false,
       "locked": {
-        "lastModified": 1797482255,
-        "narHash": "sha256-Jj0CkNw0TR6RF/yRt81vi5rtoVYjmfGBL8dWLAFXdxY=",
+        "lastModified": 1797884058,
+        "narHash": "sha256-vO+UtAb/E0I5zlzcVYTieTqr/Z/iulJvJH2mrvn2+/4=",
         "ref": "refs/heads/master",
-        "rev": "8c04f471f6ddb0aefb06230c090d297ef00cfdda",
+        "rev": "8994cbebf5784968a835ca128e154bf2ea82a5c5",
         "shallow": true,
         "submodules": true,
         "type": "git",
